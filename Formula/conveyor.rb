@@ -7,19 +7,19 @@ class Conveyor < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/piacsek/conveyor/releases/download/v0.50.1/conveyor-aarch64-apple-darwin.tar.gz"
-      sha256 "25f8d9d0b8f59a65399c9e9ff56ddd94a38331accbcb2780d79da66614cad716"
+      url "https://github.com/piacsek/conveyor/releases/download/v0.50.2/conveyor-aarch64-apple-darwin.tar.gz"
+      sha256 "8afdc87a5a52b5acee9e6c27ad47b208f9d23f60e012f16d764bade946d14089"
     end
     on_intel do
-      url "https://github.com/piacsek/conveyor/releases/download/v0.50.1/conveyor-x86_64-apple-darwin.tar.gz"
-      sha256 "7954dc5612bb2449e8d71d5fb63c1dd89e8839c5649abb9ecf4f5464cd9685b8"
+      url "https://github.com/piacsek/conveyor/releases/download/v0.50.2/conveyor-x86_64-apple-darwin.tar.gz"
+      sha256 "5d050fff0fdd91bd4ceae11d1d4c4f4306f016eaee5acb61613ea86e76694a6b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/piacsek/conveyor/releases/download/v0.50.1/conveyor-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0d28b30bbe9da7bc412f7bcb84a8a1ae10d499d61621daab983a5c4ef272d4bb"
+      url "https://github.com/piacsek/conveyor/releases/download/v0.50.2/conveyor-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "008df7a35c4be5ead07b9589a508a4b474e2f3d94f91c7bfdad5ca1bf3e81c1d"
     end
   end
 
