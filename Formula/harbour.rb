@@ -5,19 +5,19 @@ class Harbour < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/piacsek/harbour/releases/download/v0.67.4/harbour-aarch64-apple-darwin.tar.gz"
-      sha256 "537dcdbd01ceeb35601f138f3b983f31b198b0d03513ad7b62a497eda3ef9c5d"
+      url "https://github.com/piacsek/harbour/releases/download/v0.68.0/harbour-aarch64-apple-darwin.tar.gz"
+      sha256 "d19720c304975809287c0864fb75d4b6125703228d5068897739d6309905c23d"
     end
     on_intel do
-      url "https://github.com/piacsek/harbour/releases/download/v0.67.4/harbour-x86_64-apple-darwin.tar.gz"
-      sha256 "84b95f5fb53f9a4d52b24d501367b0e7a4ee7f3118f221715f92566f8142608f"
+      url "https://github.com/piacsek/harbour/releases/download/v0.68.0/harbour-x86_64-apple-darwin.tar.gz"
+      sha256 "73c8abb325b196d352494627f4e5fbd834ee984512c577ee9f30e99b1641e4ba"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/piacsek/harbour/releases/download/v0.67.4/harbour-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ff65d0e2e0cc7909f3aba88188d4f0b8712d847322724b5d62741c742401ea70"
+      url "https://github.com/piacsek/harbour/releases/download/v0.68.0/harbour-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d691fb357245e153dcacc37fe509a28da752bab5c0d25903e0306de965669f1d"
     end
   end
 
